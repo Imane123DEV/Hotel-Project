@@ -1,0 +1,462 @@
+/*Ait-Mouh Imane / IAGI-1*/
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*================= HEADER ================= */
+.header {
+    height: 100px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("../ciel.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+
+}
+/* ================= NAVBAR ================= */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:white;
+    color: #002859;
+    padding: 10px 20px;
+    border: #002859 solid 2px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    padding: 1rem;
+}
+
+nav ul li a {
+    color: #0D172C; 
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #87CEEB; /* skyblue */
+    color: #001F54;
+}
+/* CONTENU HEADER*/
+.header-content {
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color :#16254A;
+}
+
+.header-content h1 {
+    font-size: 28px;
+}
+
+.header-content p {
+    font-size: 16px;
+}
+
+.header-content button {
+    padding: 8px 15px;
+    border: none;
+    background-color: #f39c12;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* ================= BODY ================= */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    text-align:center;
+}
+
+
+/* ================= SECTIONS ================= */
+section {
+    padding: 2rem;
+    margin: 1.5rem;
+    border-radius: 10px;
+    background-color: #F5F8FF; /* blanc */
+}
+
+/* ================= SEARCH FLEX ================= */
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.search input,
+.search select {
+    padding: 0.7rem;
+    border-radius: 8px;
+    border: 1px solid #001F54; 
+    flex: 1 1 150px;
+}
+
+.search button {
+    padding: 0.7rem 1.5rem;
+    background-color: #001F54; 
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background-color: #87CEEB; 
+    color: #001F54;
+}
+
+/* ================= GRID HOTELS ================= */
+.hotels {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+/* ================= CARD ================= */
+.card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card button {
+    margin: 15px 0;
+    padding: 10px 20px;
+    border: none;
+    background-color: #001F54; 
+    color: #FFFFFF;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* ================= IMAGE RESPONSIVE ================= */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+/* ================= Discount ================= */
+.discounts {
+    padding: 40px;
+    background-color: #F5F8FF;
+    text-align: center;
+}
+
+.discounts h2 {
+    margin-bottom: 30px;
+}
+
+/* CONTAINER */
+.discount-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.discount-card {
+    position: relative;
+    width: 280px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.discount-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* BADGE */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: red;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* TEXT */
+.discount-card h3 {
+    margin: 10px 0;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.new-price {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.discount-card button {
+    margin-bottom: 15px;
+    padding: 8px 15px;
+    border: none;
+    background-color: #001F54;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.discount-card button:hover {
+    background-color: #3d5785;
+}
+
+/* HOVER */
+.discount-card:hover {
+    transform: scale(1.05);
+}
+
+/* CART */
+.cart ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cart li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: white;
+    border-radius: 8px;
+    border-left: 4px solid #3498db;
+}
+
+.cart li button {
+    background: #e74c3c;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.cart li button:hover {
+    background: #c0392b;
+}
+
+.total {
+    font-weight: bold;
+    margin-top: 15px;
+    text-align: right;
+    font-size: 18px;
+    color: #2c3e50;
+}
+
+/* PAYMENT FORM */
+.payment form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.payment input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.payment input:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.payment button {
+    background: #001F54;
+    padding: 10px;
+    font-size: 16px;
+    color: white;
+}
+
+.payment button:hover {
+    background: #234692;
+}
+
+/* CONFIRMATION */
+.confirmation {
+    text-align: center;
+}
+
+.confirmation span {
+    color: #e67e22;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+/* MAIN CONTAINER */
+.cancel-container {
+    padding: 30px;
+    text-align: center;
+}
+
+/* TITLE */
+.cancel-container h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+/* CARD */
+.cancel-card {
+    width: 400px;
+    margin: auto;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.cancel-card:hover {
+    transform: translateY(-5px);
+}
+
+/* INFO SECTION */
+.info {
+    background: #ecf0f1;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* POLICY */
+.policy {
+    background: #fff3cd;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* BUTTON */
+.btn-cancel {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #e74c3c;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cancel:hover {
+    background: #c0392b;
+}
+
+
+
+/* ================= FOOTER ================= */
+footer {
+    background-color: #001F54; /* navy */
+    color: #FFFFFF;
+    text-align: center;
+    padding: 1rem;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    text-align: center;
+    margin: 30px 0;
+    color:#16254A;
+}
+
+.rooms-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.room-card {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.room-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+/* effet hover */
+.room-card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+/* ================= MEDIA QUERIES ================= */
+@media (max-width: 768px) {
+
+    .booking-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .field {
+        width: 100%;
+    }
+
+    .field input {
+        width: 100%;
+    }
+
+    .booking-bar button {
+        width: 100%;
+    }
+}

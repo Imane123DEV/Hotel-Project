@@ -1,0 +1,263 @@
+<!--Ait-Mouh Imane / IAGI-1-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Booking</title>
+<link rel="stylesheet" href="../css/style-espaceClient.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Hotel Booking</h1>
+    </header>
+
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2 class="logo">HotelBooking</h2>
+
+        <ul class="menu">
+            <li><a href="#">Accueil</a></li>
+            <li><a href="#">Hôtels</a></li>
+            <li><a href="#">Réservations</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="signup.html" class="btn">Sign Up</a></li>
+        </ul>
+
+        <div class="burger">☰</div>
+    </nav>
+
+    <section class="hero">
+        <!-- CONTENU -->
+        <div class="header-content">
+            <h1>Trouvez votre hôtel idéal</h1>
+            <p>Réservez facilement au meilleur prix</p>
+            <button>Explorer</button>
+        </div>
+    </section>
+
+    <!-- ================= CLIENT SPACE ================= -->
+
+    <h2 class="title">Espace Client</h2>
+    <!-- Search -->
+    <section class="search">
+        <h3>Recherche d'hôtel</h3>
+        <input type="text" placeholder="Ville...">
+        <input type="date" placeholder="Check-in" onfocus="(this.type='date')" 
+            onblur="if(!this.value)this.type='text'" 
+            class="custom-input">
+        <input type="date" placeholder="Check-out" onfocus="(this.type='date')" 
+            onblur="if(!this.value)this.type='text'" 
+            class="custom-input">
+
+        <select>
+            <option>Nombre d'étoiles</option>
+            <option>⭐⭐⭐⭐⭐</option>
+            <option>⭐⭐⭐⭐</option>
+            <option>⭐⭐⭐</option>
+        </select>
+
+        <select>
+            <option>Distance du centre</option>
+            <option>Moins de 1 km</option>
+            <option>Moins de 5 km</option>
+        </select>
+
+        <select>
+            <option>Type de repas</option>
+            <option>Petit déjeuner</option>
+            <option>Demi-pension</option>
+            <option>Pension complète</option>
+        </select>
+
+        <button>Rechercher</button>
+    </section>
+
+    <!-- Hotels -->
+    <h1 class="title">Liste des hôtels</h1>
+    <section class="hotels">
+
+        <div class="card">
+            <img src="../mamounia.jpg">
+            <h3>Hotel Mamounia</h3>
+            <p>📍Marrakech, Maroc</p>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>1200 DH/nuit</p>
+            <button>Voir détails</button>
+        </div>
+
+        <div class="card">
+            <img src="../Beachfront.jpeg">
+            <h3>Hotel Beachfront</h3>
+            <p>📍Agadir, Maroc</p>
+            <p>⭐⭐⭐⭐</p>
+            <p>800 DH/nuit</p>
+            <button>Voir détails</button>
+        </div>
+        
+        <div class="card">
+            <img src="../Hilton.jpg">
+            <h3>Hotel Hilton</h3>
+            <p>📍Tanger, Maroc</p>
+            <p>⭐⭐⭐⭐⭐</p>
+            <p>1200 DH/nuit</p>
+            <button>Voir détails</button>
+        </div>
+    </section>
+
+    <!-- Room Details -->
+    <h1 class="title">Nos Chambres</h1>
+    <section class="rooms-container">
+
+            <!-- Chambre Simple -->
+            <div class="room-card">
+                <img src="../chambreSimple.jpg" alt="Chambre Simple">
+                <h2>Chambre Simple</h2>
+                <p class="price">500 DH / nuit</p>
+                <p>
+                    Chambre confortable pour une personne avec lit simple,
+                    WiFi gratuit et salle de bain privée.
+                </p>
+            </div>
+
+            <!-- Chambre Double -->
+            <div class="room-card">
+                <img src="../chambreDouble.jpg" alt="Chambre Double">
+                <h2>Chambre Double</h2>
+                <p class="price">800 DH / nuit</p>
+                <p>
+                    Chambre spacieuse avec lit double, télévision,
+                    climatisation et balcon.
+                </p>
+            </div>
+
+            <!-- Suite -->
+            <div class="room-card">
+                <img src="../suite.jpg" alt="Suite">
+                <h2>Suite</h2>
+                <p class="price">1500 DH / nuit</p>
+                <p>
+                    Suite luxueuse avec salon, vue panoramique,
+                    jacuzzi et service premium.
+                </p>
+            </div>
+    </section>
+            
+        
+
+    <!-- Discounts -->
+        <h1 class="title">Offres Spéciales</h1>
+        <section class="discounts">
+
+            
+
+            <div class="discount-container">
+
+                <!-- Discount 1 -->
+                <div class="discount-card">
+                    <span class="badge">-20%</span>
+                    <img src="../atlas.jpg" alt="Hotel">
+                    <h3>Hotel Atlas</h3>
+                    <p class="old-price">800 DH</p>
+                    <p class="new-price">640 DH / nuit</p>
+                    <button>Réserver</button>
+                </div>
+
+                <!-- Discount 2 -->
+                <div class="discount-card">
+                    <span class="badge">-30%</span>
+                    <img src="../mamounia.jpg" alt="Hotel">
+                    <h3>Hotel Marrakech Palace</h3>
+                    <p class="old-price">1200 DH</p>
+                    <p class="new-price">840 DH / nuit</p>
+                    <button>Réserver</button>
+                </div>
+
+                <!-- Discount 3 -->
+                <div class="discount-card">
+                    <span class="badge">-15%</span>
+                    <img src="../beach.jpg" alt="Hotel">
+                    <h3>Hotel Agadir Beach</h3>
+                    <p class="old-price">900 DH</p>
+                    <p class="new-price">765 DH / nuit</p>
+                    <button>Réserver</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CART -->
+        <section class="cart">
+            <h2>🛒 carte virtuelle</h2>
+
+            <ul>
+                <li>Chambre Simple - 90 DH <button>supprimer</button></li>
+                <li>Suite - 1500 DH <button>supprimer</button></li>
+            </ul>
+
+            <p class="total">Total: 1590 DH</p>
+        </section>
+
+        <!-- PAYMENT -->
+        <section class="payment">
+            <h2>💳 Paiement Sécurisé</h2>
+
+            <form>
+                <input type="text" placeholder="Nom de la carte" required>
+                <input type="text" placeholder="Numéro de carte" required>
+                <input type="text" placeholder="Date d'expiration" required>
+                <input type="text" placeholder="CVV" required>
+
+                <button type="submit">Payer</button>
+            </form>
+        </section>
+
+        <!-- CONFIRMATION -->
+        <section class="confirmation">
+            <h2>📩 Confirmation</h2>
+            <p>Votre réservation sera confirmée par email après le paiement.</p>
+            <p>Status: <span>Pending...</span></p>
+        </section>
+
+        <!-- CANCELLATION -->
+        <h1 class="title">Annulation de Réservation</h1>
+        <section class="cancel-container">
+
+
+            <!-- Card -->
+            <div class="cancel-card">
+
+                <div class="info">
+                    <h3>Détails de la Réservation</h3>
+                    <p>🏨 Chambre: <strong>Suite</strong></p>
+                    <p>📅 Arrivée: <strong>12/04/2026</strong></p>
+                    <p>💰 Total: <strong>1500 DH</strong></p>
+                </div>
+
+                <div class="policy">
+                    <h3>Politique d'Annulation</h3>
+                    <p>✔ Annulation gratuite avant 48h</p>
+                    <p>⚠ Frais de 50% si moins de 48h</p>
+                    <p>❌ Facturation de 100% pour les annulations après 48h</p>
+                </div>
+
+                <button class="btn-cancel">Cancel Reservation</button>
+
+            </div>
+
+        </section>
+
+   
+
+<footer>
+    <p>© 2026 Hotel Booking</p>
+</footer>
+
+</body>
+</html>

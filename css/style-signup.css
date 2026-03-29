@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f6ff; /* fond bleu clair */
+}
+
+/* Container centré */
+.container {
+    width: 320px;
+    margin: 100px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 53, 128, 0.2);
+}
+
+/* Titre */
+h2 {
+    text-align: center;
+    color: #003580; /* bleu Booking */
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    border: 1px solid #ccd0d5;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: #0071c2;
+    box-shadow: 0 0 5px rgba(0,113,194,0.3);
+}
+
+/* Bouton */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0071c2; /* bleu principal */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #005999;
+}
+
+/* Message */
+#message {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #0071c2;
+}
